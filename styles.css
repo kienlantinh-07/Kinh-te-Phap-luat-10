@@ -1,9 +1,9 @@
 :root {
-  --primary: #1d4ed8;
-  --primary-dark: #1e3a8a;
-  --primary-light: #dbeafe;
-  --accent: #0369a1;
-  --accent-light: #e0f2fe;
+  --primary: #a21caf;
+  --primary-dark: #701a75;
+  --primary-light: #fae8ff;
+  --accent: #db2777;
+  --accent-light: #fce7f3;
   --bg: #f8fafc;
   --surface: #ffffff;
   --border: #e2e8f0;
@@ -38,7 +38,7 @@ body {
 
 /* Header */
 .app-header {
-  background: linear-gradient(135deg, #1e3a8a 0%, #0369a1 100%);
+  background: linear-gradient(135deg, #701a75 0%, #c026d3 55%, #db2777 100%);
   color: #fff;
   padding: 1.25rem 1.5rem;
   box-shadow: var(--shadow-md);
@@ -470,7 +470,7 @@ body {
 
 .mcq-opt:hover:not(:disabled) {
   border-color: var(--primary);
-  background: #eff6ff;
+  background: #fdf4ff;
 }
 
 .mcq-opt.selected {
@@ -640,7 +640,7 @@ body {
 
 .short-input:focus {
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+  box-shadow: 0 0 0 3px rgba(162, 28, 175, 0.15);
 }
 
 .short-unit {
@@ -662,7 +662,7 @@ body {
   margin-top: 1rem;
   padding: 0.95rem 1.1rem;
   border-radius: 10px;
-  background: #f0f9ff;
+  background: #fdf2f8;
   border-left: 4px solid var(--accent);
   font-size: 0.92rem;
 }
@@ -774,8 +774,8 @@ body {
   text-align: center;
   padding: 0.8rem;
   border-radius: 10px;
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
+  background: #fdf4ff;
+  border: 1px solid #f5d0fe;
   margin-bottom: 1rem;
 }
 
@@ -825,7 +825,7 @@ body {
 .q-nav-dot.answered {
   background: var(--accent-light);
   border-color: var(--accent);
-  color: #1d4ed8;
+  color: #a21caf;
 }
 
 .q-nav-dot.res-correct {
@@ -841,7 +841,7 @@ body {
 }
 
 .exam-section-header {
-  background: linear-gradient(90deg, #1e3a8a 0%, #0284c7 100%);
+  background: linear-gradient(90deg, #86198f 0%, #db2777 100%);
   color: #fff;
   padding: 0.75rem 1.15rem;
   border-radius: 10px;
@@ -1056,8 +1056,8 @@ body {
   gap: 0.75rem;
   margin-bottom: 1rem;
   padding: 0.75rem 1.1rem;
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
+  background: #fdf4ff;
+  border: 1px solid #f5d0fe;
   border-radius: 10px;
   font-size: 0.88rem;
   color: #134e4a;
@@ -1520,7 +1520,7 @@ body {
 }
 
 .essay-table th {
-  background: #eff6ff;
+  background: #fdf4ff;
   color: var(--primary-dark);
   font-weight: 700;
 }
@@ -1568,8 +1568,8 @@ body {
   display: inline-block;
   padding: 0.1rem 0.42rem;
   border-radius: 5px;
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
+  background: #fdf4ff;
+  border: 1px solid #f5d0fe;
   color: var(--primary-dark);
   font-weight: 700;
   font-size: 0.78rem;
@@ -1583,8 +1583,8 @@ body {
   width: 24px;
   height: 24px;
   border-radius: 6px;
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
+  background: #fdf4ff;
+  border: 1px solid #f5d0fe;
   color: var(--primary-dark);
   font-weight: 700;
   font-size: 0.8rem;
@@ -1611,8 +1611,8 @@ body {
 }
 
 .tf-row.tf-next-focus {
-  border-color: #93c5fd;
-  background: #eff6ff;
+  border-color: #f0abfc;
+  background: #fdf4ff;
 }
 
 .practice-card-footer {
@@ -1695,8 +1695,8 @@ body {
 }
 
 .legend-dot.dot-unanswered {
-  background: #bfdbfe;
-  border: 1px solid #93c5fd;
+  background: #f5d0fe;
+  border: 1px solid #f0abfc;
 }
 
 .practice-nav-grid {
@@ -1711,9 +1711,9 @@ body {
 .p-nav-btn {
   height: 36px;
   border-radius: 8px;
-  border: 1.5px solid #bfdbfe;
-  background: #eff6ff;
-  color: #1e3a8a;
+  border: 1.5px solid #f5d0fe;
+  background: #fdf4ff;
+  color: #701a75;
   font-weight: 600;
   font-size: 0.86rem;
   cursor: pointer;
@@ -1722,7 +1722,7 @@ body {
 
 .p-nav-btn:hover {
   border-color: var(--primary);
-  background: #dbeafe;
+  background: #fae8ff;
 }
 
 .p-nav-btn.status-correct {
@@ -1795,11 +1795,11 @@ body {
 }
 
 .ref-row-highlight {
-  background: #e0f2fe !important;
+  background: #fce7f3 !important;
 }
 
 .ref-row-highlight td {
-  color: #1e3a8a;
+  color: #701a75;
   font-weight: 500;
 }
 
