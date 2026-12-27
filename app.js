@@ -1,8 +1,8 @@
 // ==========================================
 // STATE & HELPERS
 // ==========================================
-const PRACTICE_STORAGE_KEY = 'ktpl10_practice_v1';
-const EXAM_HISTORY_KEY = 'ktpl10_exam_history_v1';
+const PRACTICE_STORAGE_KEY = 'ktpl10_practice_v2';
+const EXAM_HISTORY_KEY = 'ktpl10_exam_history_v2';
 
 const desktopPracticeMQ = window.matchMedia('(min-width: 901px)');
 function isDesktopPracticeMode() {
@@ -802,9 +802,10 @@ function buildPracticeMcqCard(q, desktopMode = false) {
 
   card.innerHTML = `
     <div class="q-header">
-      <span class="q-num">Câu ${q.id}</span>
+      <span class="q-num">Câu ${q.id}${q.bai ? ` (${escapeHtml(q.bai)})` : ''}</span>
       ${renderBadges(q.topic, q.level)}
     </div>
+    ${renderExcerpt(q.excerpt, q.citation)}
     <div class="q-text">${escapeHtml(q.question)}</div>
     ${renderTable(q.table)}
     ${optionsHtml}
@@ -1158,6 +1159,7 @@ function renderExam() {
         <span class="q-num">Câu ${idx + 1}</span>
         ${renderBadges(q.topic, q.level)}
       </div>
+      ${renderExcerpt(q.excerpt, q.citation)}
       <div class="q-text">${escapeHtml(q.question)}</div>
       ${renderTable(q.table)}
       ${optsHtml}
